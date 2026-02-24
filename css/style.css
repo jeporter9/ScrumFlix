@@ -36,6 +36,7 @@ h1, h2, p, nav a, footer {
     padding: 12px;
     border: 1px solid #ccc;
     color: black;
+    text-align:center;
 }
 
 #scheduleTable th {
@@ -70,4 +71,7 @@ h1, h2, p, nav a, footer {
 .movie-hover:hover .movie-popup {
     visibility: visible;
     opacity: 1;
+}
+#scheduleTable td:nth-child(3), #scheduleTable td:nth-child(4) {
+    width: 100px;
 }
